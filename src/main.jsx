@@ -1,0 +1,13 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import '@fontsource/barlow/latin-400.css'
+import '@fontsource/barlow/latin-600.css'
+import '@fontsource/barlow-condensed/latin-600.css'
+import '@fontsource/noto-nastaliq-urdu/arabic-400.css'
+import '@fontsource/noto-nastaliq-urdu/arabic-700.css'
+import App from './App.jsx'
+import './styles.css'
+
+createRoot(document.getElementById('root')).render(<StrictMode><App /></StrictMode>)
+
+if (import.meta.env.PROD && 'serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js')

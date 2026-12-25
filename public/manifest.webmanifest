@@ -1,0 +1,14 @@
+{
+  "name": "Bijli Guard",
+  "short_name": "Bijli Guard",
+  "description": "See when your electricity bill will jump, before it does.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e9eeee",
+  "theme_color": "#16262b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
